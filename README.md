@@ -1,8 +1,14 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=160&section=header&text=Hi%20:v&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=you%20still%20have%20a%20chance%20of%20going%20back&descAlignY=60&descSize=15" width="100%" />
+# Hi :v
+
+*if you're here you still have a chance of going back*
+
+🥺
 
 </div>
+
+---
 
 ### ✦ About me
 
@@ -26,8 +32,6 @@ really you're gonna be super duper mega impressedddd!
 
 # a n t i g r a v i t y ♡
 
-<img src="https://img.shields.io/badge/powered%20by-questionable%20decisions-cba6f7?style=for-the-badge" />
-
 </div>
 
 i will not share more details besides the fact my broke ass deals with the weekly and 5 hour limits with pain
@@ -46,7 +50,7 @@ call me either blind or curious, probably the first one
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Currently%20cooking-Mi%20Manager-cba6f7?style=for-the-badge&logo=github&logoColor=white" />
+**Mi Manager**
 
 </div>
 
@@ -56,7 +60,7 @@ check my repo if its public. not especially reliable, but it works for me. if ya
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
+🥺
 
 <sub>♡ thanks for stopping by, or something</sub>
 
